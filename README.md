@@ -1,4 +1,9 @@
 <h1 align="center">Hi there, I'm Piyush Goel! 👋</h1>
+<p align="center">
+  <a href="https://github.com/DenverCoder1/readme-typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&random=false&width=435&lines=Dreaming+in+code;Coding+my+dreams&center=true&width=500&height=50">
+  </a>
+</p>
 
 <h3 align="center">MCA Student @ BVICAM | Java Backend Developer | Data Science Enthusiast</h3>
 
