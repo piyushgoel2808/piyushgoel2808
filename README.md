@@ -10,6 +10,9 @@
   <a href="https://linkedin.com/in/piyush-goel-26548b142">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
+  <a href="https://www.credly.com/users/piyush-goel.3b91bb57">
+    <img src="https://img.shields.io/badge/Credly_Badges-FF6B00?style=for-the-badge&logo=credly&logoColor=white" />
+  </a>
   <a href="https://piyushgoel2808.github.io/CV/">
     <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=html5&logoColor=white" />
   </a>
@@ -30,7 +33,7 @@
 
 ### 💻 **Tech Stack**
 
-**Programming Languages**
+**Languages**
 <br>
 <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
 <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python" />
@@ -38,34 +41,22 @@
 <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
 <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
 
-**Backend & Frameworks**
+**Backend & Tools**
 <br>
 <img src="https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white" alt="Spring" />
 <img src="https://img.shields.io/badge/Spring_Boot-%236DB33F.svg?style=for-the-badge&logo=spring-boot&logoColor=white" alt="SpringBoot" />
 <img src="https://img.shields.io/badge/swing-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white" alt="Swing" />
+<img src="https://img.shields.io/badge/eclipse-%232C2255.svg?style=for-the-badge&logo=eclipse&logoColor=white" alt="Eclipse" />
+<img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 
-**Data Science & Tools**
+**Data Science**
 <br>
 <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="PowerBI" />
 <img src="https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
 <img src="https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-<img src="https://img.shields.io/badge/eclipse-%232C2255.svg?style=for-the-badge&logo=eclipse&logoColor=white" alt="Eclipse" />
-<img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 
 ---
-
-### 🏅 **Certifications (IBM & Credly)**
-
-| **IBM Data Science Professional** | **Data Analysis with Python** | **Data Visualization** |
-|:---:|:---:|:---:|
-| <img src="https://images.credly.com/size/340x340/bk/2016-06/2753/2016-06-2753-1467053303.png" width="120" /> | <img src="https://images.credly.com/size/340x340/bk/2019-12/6240/6240-1582218084.png" width="120" /> | <img src="https://images.credly.com/size/340x340/bk/2019-12/6242/6242-1582218335.png" width="120" /> |
-| **Applied Data Science Capstone** | **Python Project for Data Science** | **Tools for Data Science** |
-| <img src="https://images.credly.com/size/340x340/bk/2019-12/6243/6243-1582218491.png" width="120" /> | <img src="https://images.credly.com/size/340x340/bk/2020-07/9985/9985-1595276329.png" width="120" /> | <img src="https://images.credly.com/size/340x340/bk/2019-12/6239/6239-1582217822.png" width="120" /> |
-
----
-
-### 📊 **GitHub Stats**
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=piyushgoel2808&show_icons=true&theme=radical&count_private=true" alt="piyushgoel2808" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=piyushgoel2808&layout=compact&theme=radical" alt="piyushgoel2808" />
 </p>
