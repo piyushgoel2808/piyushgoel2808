@@ -4,7 +4,7 @@
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&random=false&width=435&lines=Dreaming+in+code;Coding+my+dreams&center=true&width=500&height=50">
   </a>
 </p>
-
+---
 <h3 align="center">MCA Student @ BVICAM | Java Backend Developer | Data Science Enthusiast</h3>
 
 <p align="center"> 
@@ -62,6 +62,4 @@
 
 ---
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=piyushgoel2808&layout=compact&theme=radical" alt="piyushgoel2808" />
-</p>
+
