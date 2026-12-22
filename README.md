@@ -67,12 +67,12 @@ I build end-to-end LLM applications, multimodal document-intelligence pipelines,
 ### GitHub Activity
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=piyushgoel2808&theme=tokyo-night&hide_border=true&bg_color=0d1117&area=true" width="100%" alt="Piyush Goel GitHub Activity Graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=piyushgoel2808&theme=tokyo-night&hide_border=true&bg_color=0d1117&area=true" width="100%" alt="Piyush Goel GitHub Activity Graph" />
 </div>
 
 <br />
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=piyushgoel2808&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&include_all_commits=true" alt="GitHub Stats" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=piyushgoel2808&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
   <img height="165em" src="https://github-readme-streak-stats.herokuapp.com/?user=piyushgoel2808&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
 </div>
